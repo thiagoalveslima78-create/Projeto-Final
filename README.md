@@ -18,3 +18,17 @@ Analisar a distribuição dos salários e a relação entre cargos e departament
 |HR.JOB_HISTORY| Informações de histórico de cargo| Fato|
 |HR.LOCATIONS| Informações de endereços| Dimensão|
 |HR.REGIONS| Informações de regiões| Dimensão|
+
+## Problemas a ser resolvido
+
+A equipe de análise foi chamada para estudar os dados de RH da empresa com foco em funcionários, cargos, departamentos, salários, distribuição e distribuição geográfica. O Objetivo é entender melhor a distribuição dos salários, a relação entre cargos e departamentos e os padrões de remunerção por região.
+
+## DESAFIO
+
+A diretoria precisa de duas informações
+
+**Query 1 -  Salário por departamento e cargo**
+- Objetivo: analisar a distribuição dos salários por departamento e cargo
+
+**Query 2 - Funcionários por Região (com localização)**
+- Objetivo: analisar salários e distribuição geográfica (cidade, estado ou país)
